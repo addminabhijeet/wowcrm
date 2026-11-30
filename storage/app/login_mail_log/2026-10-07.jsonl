@@ -1,0 +1,8 @@
+{"user_id":70,"time":"2026-10-07 04:43:51","status":"skipped","message":"SMTP username not set in .env"}
+{"user_id":57,"time":"2026-10-07 04:44:42","status":"skipped","message":"SMTP username not set in .env"}
+{"user_id":57,"time":"2026-10-07 05:05:18","status":"skipped","message":"SMTP username not set in .env"}
+{"user_id":126,"time":"2026-10-07 05:53:38","status":"skipped","message":"SMTP username not set in .env"}
+{"user_id":70,"time":"2026-10-07 06:58:04","status":"failed","message":"Failed to authenticate on SMTP server with username \"abhijeet.norloxsolution@gmail.com\" using the following authenticators: \"LOGIN\", \"PLAIN\", \"XOAUTH2\". Authenticator \"LOGIN\" returned \"Expected response code \"235\" but got code \"535\", with message \"535-5.7.8 Username and Password not accepted. For mo"}
+{"user_id":70,"time":"2026-10-07 07:02:39","status":"sent","message":"Sent to abhijeetkumar9006185@gmail.com, addmin.abhijeet@gmail.com"}
+{"user_id":70,"time":"2026-10-07 07:27:38","status":"sent","message":"Sent to krittimpurohit.norloxsolutions@gmail.com","event":"logout"}
+{"user_id":70,"time":"2026-10-07 07:27:43","status":"sent","message":"Sent to krittimpurohit.norloxsolutions@gmail.com","event":"login"}
