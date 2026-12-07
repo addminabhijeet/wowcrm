@@ -215,11 +215,11 @@ $script ='<script>
                         <div class="tab-pane fade" id="pills-change-passwork" role="tabpanel">
                             <div class="mb-20">
                                 <label for="your-password" class="form-label fw-semibold text-primary-light text-sm mb-8">New Password</label>
-                                <input type="password" name="password" class="form-control radius-8" id="your-password" placeholder="Enter New Password" autocomplete="new-password">
+                                <input type="password" name="password" class="form-control radius-8" id="your-password" placeholder="Enter New Password" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');">
                             </div>
                             <div class="mb-20">
                                 <label for="confirm-password" class="form-label fw-semibold text-primary-light text-sm mb-8">Confirm Password</label>
-                                <input type="password" name="password_confirmation" class="form-control radius-8" id="confirm-password" placeholder="Confirm Password" autocomplete="new-password">
+                                <input type="password" name="password_confirmation" class="form-control radius-8" id="confirm-password" placeholder="Confirm Password" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');">
                             </div>
                         </div>
 
