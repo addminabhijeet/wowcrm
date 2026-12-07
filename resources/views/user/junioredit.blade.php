@@ -114,6 +114,15 @@ $script ='<script>
                         </button>
                     </li>
                 </ul>
+                @if ($errors->any())
+                    <div class="alert alert-danger mb-16">
+                        <ul class="mb-0">
+                            @foreach ($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endif
                 <form action="{{ route('users.junior.update', $user->id) }}" method="POST" enctype="multipart/form-data">
                     @csrf
                     @method('PUT')

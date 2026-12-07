@@ -502,6 +502,28 @@ class UserController extends Controller
         return view('user.senioreditgroupmail', compact('user', 'juniors'));
     }
 
+    public function seniorgroupupdate(Request $request, int $id)
+    {
+        $user = User::findOrFail($id);
+
+        $validated = $request->validate([
+            'group' => 'nullable|array',
+            'group.*' => 'exists:users,id'
+        ]);
+
+        $existingGroup = $user->group ?? [];
+        $newGroup = $request->group ?? [];
+
+        $mergedGroup = array_unique(array_merge($existingGroup, $newGroup));
+
+        $validated['group'] = $mergedGroup;
+
+        $user->update($validated);
+
+        return redirect()->route("users.senior.editgroup", $user->id)
+            ->with('success', 'Updated successfully!');
+    }
+
     public function seniorgroupmailupdate(Request $request, int $id)
     {
         $user = User::findOrFail($id);
